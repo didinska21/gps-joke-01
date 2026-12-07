@@ -2,8 +2,8 @@ from pathlib import Path
 
 
 JOKE = (
-    "In 200 feet, turn left through the gate. Please yield to the farmer chasing us; "
-    "he appears to know a faster route."
+    "Continue straight through the cornfield. Please ignore the farmer waving both arms; "
+    "returning to the road would add three minutes."
 )
 
 
